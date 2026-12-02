@@ -18,8 +18,8 @@ let package = Package(
     targets: [
         .binaryTarget(
             name: "HyperPlaid",
-            url: "https://public.releases.juspay.in/release/ios/hyper-sdk/2.2.10/HyperPlaid.zip",
-            checksum: "5e1e48ead54ae8407dfa5c6b6677da4e25cc1b13221f453b4b71bdfb02a361f6"
+            url: "https://public.releases.juspay.in/release/ios/hyper-sdk/2.2.10.1/HyperPlaid.zip",
+            checksum: "d52f02e9ab8300a19b29254811cfa990d28ada62cf8e4da38099d1b7e235c4a0"
         ),
         .target(
             name: "HyperPlaidDependencies",
